@@ -1,10 +1,10 @@
 Fulguris is using [WebView] to display web pages.
 
 # DevTools
-Fulguris provides easy access to [WebView DevTools] from *Menu > Settings > About > WebView version*.
+Fulguris provides easy access to WebView [DevTools] from *Menu > Settings > About > WebView version*.
 
 ## WebView Flags
-From the [WebView DevTools] you can change so called Flags allowing you to tweak your [WebView] behaviour.
+From the WebView [DevTools] you can change so called Flags allowing you to tweak your [WebView] behaviour.
 Here we list some notably Flags you may want to try out. After changing your Flags make sure you restart Fulguris for them to take effect.
 
 ### SwipeToMoveCursor
@@ -12,7 +12,7 @@ From Android 11 you can enable this flag. It will make it easier to reposition y
 Just swipe within a focused text field filled with text and see how you can now move your cursor easily.
 
 ## Change WebView Provider
-From the menu of your [WebView DevTools] you can *Change WebView Provider*.
+From the menu of your WebView [DevTools] you can *Change WebView Provider*.
 That will let you select your WebView implementation.
 Though actually installing WebView implementations other than the Android System WebView can be tricky.
 This feature is also accessible from your [developer options].
@@ -37,7 +37,7 @@ Android devices [restrict the packages] that [can provide WebView] implementatio
 
 
 [WebView]: https://www.chromium.org/developers/androidwebview
-[WebView DevTools]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/developer-ui.md
+[DevTools]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/developer-ui.md
 [developer options]: https://developer.android.com/studio/debug/dev-options
 [restrict the packages]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/build-instructions.md#Changing-package-name
 [can provide WebView]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/webview-providers.md#Package-name

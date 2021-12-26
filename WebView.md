@@ -18,8 +18,12 @@ Though actually installing WebView implementations other than the Android System
 This feature is also accessible from your [developer options].
 
 # Install alternative WebView implementations
-Your Android device should have an Android System WebView pre-installed and by default that's the only implementation you should have access to.
+Your Android device should have an Android System WebView pre-installed. By default that could be the only implementation you have access to.
 However there are a number of other WebView implementations available on Google Play.
+
+## WebView implementations
+
+Below we list some well-known WebView implementation, from the more stable ones to the experimental ones:
 
 | Name  | Package | Provider |
 | ------------- | ------------- | ------------- |

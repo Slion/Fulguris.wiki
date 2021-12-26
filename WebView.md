@@ -17,12 +17,9 @@ That will let you select your WebView implementation.
 Though actually installing WebView implementations other than the Android System WebView can be tricky.
 This feature is also accessible from your [developer options].
 
-# Install alternate WebViews
+# WebView implementations
 Your Android device should have an Android System WebView pre-installed. By default that could be the only implementation you have access to.
 However there are a number of other WebView implementations available on Google Play.
-
-## WebView implementations
-
 Below we list some well-known WebView implementation, from the more stable ones to the experimental ones:
 
 | Name  | Package | Provider |
@@ -33,9 +30,15 @@ Below we list some well-known WebView implementation, from the more stable ones 
 | Android System WebView Dev | com.google.android.webview.dev | Google Play |
 | Android System WebView Canary | com.google.android.webview.canary | Google Play |
 
+Once installed such WebView implementation can be selected from [DevTools] as WebView provider. However other third-party WebView implementation such as the one from Brave cannot be used without building your own Android ROM image. 
 
-https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/build-instructions.md#Changing-package-name
+## Install alternate WebView
+Android devices [restrict the packages] that [can provide WebView] implementations. However if you build your own Android ROM image you can extend that notably by adding Brave WebView package name to it for instance. All you need to do is [configure the Android framework] accordingly.
+
 
 [WebView]: https://www.chromium.org/developers/androidwebview
 [WebView DevTools]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/developer-ui.md
 [developer options]: https://developer.android.com/studio/debug/dev-options
+[restrict the packages]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/build-instructions.md#Changing-package-name
+[can provide WebView]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/webview-providers.md#Package-name
+[configure the Android framework]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/aosp-system-integration.md#Configuring-the-Android-framework

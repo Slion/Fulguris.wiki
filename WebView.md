@@ -36,8 +36,8 @@ Once installed such WebView implementation can be selected from [DevTools] as We
 Android devices [restrict the packages] that [can provide WebView] implementations. However if you build your own Android ROM image you can extend it by adding [Brave] package name for instance – *com.brave.browser*. All you need to do is [configure the Android framework] accordingly.
 
 # References
-[Managing WebView]
-[Building web apps in WebView] 
+- [Managing WebView]
+- [Building web apps in WebView] 
 
 [WebView]: https://www.chromium.org/developers/androidwebview
 [Chromium]: https://www.chromium.org

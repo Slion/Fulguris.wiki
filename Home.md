@@ -1,1 +1,1 @@
-Welcome to the Fulguris wiki!
+Welcome to the ⚡Fulguris wiki!

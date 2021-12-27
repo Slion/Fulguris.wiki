@@ -20,7 +20,7 @@ This feature is also accessible from your [developer options].
 # WebView implementations
 Your Android device should have an Android System WebView pre-installed. By default that could be the only implementation you have access to.
 However there are a number of other WebView implementations available on Google Play.
-Below we list some well-known WebView implementation, from the more stable ones to the experimental ones:
+Below we list some well-known [WebView implementations], from the more stable ones to the experimental ones:
 
 | Name  | Package | Provider |
 | ------------- | ------------- | ------------- |
@@ -50,3 +50,4 @@ Android devices [restrict the packages] that [can provide WebView] implementatio
 [Brave]: https://brave.com
 [Managing WebView]: https://developer.android.com/guide/webapps/managing-webview
 [Building web apps in WebView]: https://developer.android.com/guide/webapps/webview
+[WebView implementations]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/prerelease.md

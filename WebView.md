@@ -5,7 +5,7 @@ Fulguris provides easy access to WebView [DevTools] from *Menu > Settings > Abou
 
 ## WebView Flags
 From the WebView [DevTools] you can change so called Flags allowing you to tweak your [WebView] behaviour.
-Here we list some notably Flags you may want to try out. After changing your Flags make sure you restart Fulguris for them to take effect.
+Here we list some notable Flags you may want to try out. After changing your Flags make sure you restart Fulguris for them to take effect.
 
 ### SwipeToMoveCursor
 From Android 11 you can enable this flag. It will make it easier to reposition your cursor in text fields.

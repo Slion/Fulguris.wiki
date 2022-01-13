@@ -21,6 +21,8 @@ Add your name and the devices you can test Fulguris on:
 || [OnePlus 8 Pro] | Android 11  |
 || [Xiaomi Mi Pad 4] | Android 11  |
 || [Acer Chromebook CB315-3H]  | ChromeOS 97.0.4692.7  |
+| [helmick43270](https://github.com/helmick43270) ||| 
+|| LG Stylo 3 Plus  | Android 7   |
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
 [Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/
@@ -33,4 +35,4 @@ Add your name and the devices you can test Fulguris on:
 [Oneplus 7 Pro]: https://www.oneplus.com/7pro
 [OnePlus 8 Pro]: https://www.oneplus.com/8-pro
 [Xiaomi Mi Pad 4]: https://xiaomi-mi.de/mi-tablets/xiaomi-mi-pad-4-wifi-edition-4gb64gb-black/
-[Acer Chromebook CB315-3H]: https://www.acer.com/ac/en/GB/content/model/NX.HKBEK.003
+[Acer Chromebook CB315-3H]: https://www.acer.com/ac/en/GB/content/model/NX.HKBEK.003 

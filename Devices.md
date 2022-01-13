@@ -2,7 +2,7 @@ Add your name and the devices you can test Fulguris on:
 
 | Device  | OS |
 | ------------- | ------------- |
-| @Slion |
+| [Slion](https://github.com/Slion) ||
 | Samsung Galaxy Tab S6  | Android 11 |
 | Samsung Galaxy A22 4G  | Android 11  |
 | Huawei P30 Pro  | Android 10  |

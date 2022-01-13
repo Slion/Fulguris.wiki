@@ -26,4 +26,4 @@ Add your name and the devices you can test Fulguris on:
 [Samsung Galaxy S7 Edge]: https://www.samsung.com/levant/smartphones/galaxy-s7-edge-g935f/
 [HTC One M8]: https://www.htc.com/us/support/htc-one-m8/
 [LG Leon]: https://www.lg.com/uk/mobile-phones/lg-H340N
-[Oneplus 7 Pro]: https://www.oneplus.com/de/7pro#/
+[Oneplus 7 Pro]: https://www.oneplus.com/7pro

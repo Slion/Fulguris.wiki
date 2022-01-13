@@ -23,6 +23,9 @@ Add your name and the devices you can test Fulguris on:
 || [Acer Chromebook CB315-3H]  | ChromeOS 97.0.4692.7  |
 | [helmick43270](https://github.com/helmick43270) ||| 
 || LG Stylo 3 Plus  | Android 7   |
+| [Helium314](https://github.com/Helium314) ||| 
+|| Samsung Galaxy S4 Mini | Android 9 (LineageOS 16.0) |
+|| Samsung Galaxy S4 Mini Plus | Android 9 (LineageOS 16.0)  |
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
 [Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/

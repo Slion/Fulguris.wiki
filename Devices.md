@@ -20,7 +20,7 @@ Add your name and the devices you can test Fulguris on:
 || [OnePlus 8 Pro] | Android 12  |
 || [OnePlus 8 Pro] | Android 11  |
 || [Xiaomi Mi Pad 4] | Android 11  |
-|| [Chromebook CB315-3H]  | ChromeOS 97.0.4692.7  |
+|| [Acer Chromebook CB315-3H]  | ChromeOS 97.0.4692.7  |
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
 [Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/

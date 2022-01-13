@@ -1,17 +1,20 @@
 Add your name and the devices you can test Fulguris on:
 
-| Device  | OS |
-| ------------- | ------------- |
-| [Slion](https://github.com/Slion) ||
-| [Samsung Galaxy Tab S6]  | Android 11 |
-| [Samsung Galaxy A22 4G]  | Android 11  |
-| [F(x)tec Pro¹]  | Android 11  |
-| [Huawei P30 Pro]  | Android 10  |
-| [LG G8X ThinQ]  | Android 10  |
-| [F(x)tec Pro¹]  | Android 9  |
-| [Samsung Galaxy S7 Edge]  | Android 8  |
-| [HTC One M8]  | Android 8  |
-| [LG Leon]  | Android 6  |
+| User | Device  | OS |
+| ---- | ------- | -- |
+| [Slion](https://github.com/Slion) |||
+|| [Samsung Galaxy Tab S6]  | Android 11 |
+|| [Samsung Galaxy A22 4G]  | Android 11  |
+|| [F(x)tec Pro¹]  | Android 11 - Lineage 18.1  |
+|| [Huawei P30 Pro]  | Android 10  |
+|| [LG G8X ThinQ]  | Android 10  |
+|| [F(x)tec Pro¹]  | Android 9  |
+|| [Samsung Galaxy S7 Edge]  | Android 8  |
+|| [HTC One M8]  | Android 8  |
+|| [LG Leon]  | Android 6  |
+| [theriel](https://github.com/theriel) |||
+|| [Oneplus 7 Pro] | Android 11  |
+
 
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
@@ -22,3 +25,4 @@ Add your name and the devices you can test Fulguris on:
 [Samsung Galaxy S7 Edge]: https://www.samsung.com/levant/smartphones/galaxy-s7-edge-g935f/
 [HTC One M8]: https://www.htc.com/us/support/htc-one-m8/
 [LG Leon]: https://www.lg.com/uk/mobile-phones/lg-H340N
+[Oneplus 7 Pro]: https://www.oneplus.com/de/7pro#/

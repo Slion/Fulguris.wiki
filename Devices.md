@@ -14,7 +14,8 @@ Add your name and the devices you can test Fulguris on:
 || [LG Leon]  | Android 6  |
 | [theriel](https://github.com/theriel) |||
 || [Oneplus 7 Pro] | Android 11  |
-
+| [Zero3K](https://github.com/Zero3K) |||
+|| [Lenovo Tab M10 (TB-X505F) | Android 10  |
 
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/

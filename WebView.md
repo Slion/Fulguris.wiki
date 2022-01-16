@@ -38,6 +38,7 @@ Android devices [restrict the packages] that [can provide WebView] implementatio
 # References
 - [Managing WebView]
 - [Building web apps in WebView] 
+- [WebView docs]
 
 [WebView]: https://www.chromium.org/developers/androidwebview
 [Chromium]: https://www.chromium.org
@@ -51,3 +52,4 @@ Android devices [restrict the packages] that [can provide WebView] implementatio
 [Managing WebView]: https://developer.android.com/guide/webapps/managing-webview
 [Building web apps in WebView]: https://developer.android.com/guide/webapps/webview
 [WebView implementations]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/prerelease.md
+[WebView docs]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/README.md

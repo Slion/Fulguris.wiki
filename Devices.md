@@ -26,7 +26,7 @@ Add your name and the devices you can test Fulguris on:
 | [Helium314](https://github.com/Helium314) ||| 
 || Samsung Galaxy S4 Mini | Android 9 (LineageOS 16.0) |
 || Samsung Galaxy S4 Mini Plus | Android 9 (LineageOS 16.0)  |
-| [HookPro1] (https://github.com/HookPro1) |||
+| [HookPro1](https://github.com/HookPro1) |||
 || F(x)tec Pro¹ | Android 11 (LineageOS 18.1) |
 || Motorola G Power - 2020 | Android 11|
 

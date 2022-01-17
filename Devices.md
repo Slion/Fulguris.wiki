@@ -42,4 +42,4 @@ Add your name and the devices you can test Fulguris on:
 [OnePlus 8 Pro]: https://www.oneplus.com/8-pro
 [Xiaomi Mi Pad 4]: https://xiaomi-mi.de/mi-tablets/xiaomi-mi-pad-4-wifi-edition-4gb64gb-black/
 [Acer Chromebook CB315-3H]: https://www.acer.com/ac/en/GB/content/model/NX.HKBEK.003 
-[Motorola G Power - 2020]: https://www.motorola.com/us/smartphones-moto-g-power/p?skuId=617
+[Motorola G Power - 2020]: https://www.motorola.com/us/smartphones-moto-g-power/p?skuId=617/

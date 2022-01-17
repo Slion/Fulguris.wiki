@@ -27,8 +27,8 @@ Add your name and the devices you can test Fulguris on:
 || Samsung Galaxy S4 Mini | Android 9 (LineageOS 16.0) |
 || Samsung Galaxy S4 Mini Plus | Android 9 (LineageOS 16.0)  |
 | [HookPro1](https://github.com/HookPro1) |||
-|| F(x)tec Pro¹ | Android 11 (LineageOS 18.1) |
-|| Motorola G Power - 2020 | Android 11|
+|| [F(x)tec Pro¹]  | Android 11 (LineageOS 18.1) |
+|| [Motorola G Power - 2020]  | Android 11|
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
 [Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/

@@ -29,6 +29,8 @@ Add your name and the devices you can test Fulguris on:
 | [HookPro1](https://github.com/HookPro1) |||
 || [F(x)tec Pro¹]  | Android 11 (LineageOS 18.1) |
 || [Motorola G Power - 2020]  | Android 11|
+| [Uranite](https://github.com/Uranite) |||
+|| [Redmi Note 10 Pro]  | Android 11 |
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
 [Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/
@@ -43,3 +45,4 @@ Add your name and the devices you can test Fulguris on:
 [Xiaomi Mi Pad 4]: https://xiaomi-mi.de/mi-tablets/xiaomi-mi-pad-4-wifi-edition-4gb64gb-black/
 [Acer Chromebook CB315-3H]: https://www.acer.com/ac/en/GB/content/model/NX.HKBEK.003 
 [Motorola G Power - 2020]: https://www.motorola.com/us/smartphones-moto-g-power/p?skuId=617/
+[Redmi Note 10 Pro]: https://www.mi.com/global/product/redmi-note-10-pro/

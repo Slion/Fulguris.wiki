@@ -31,8 +31,8 @@ Add your name and the devices you can test Fulguris on:
 || [Motorola G Power - 2020]  | Android 11|
 | [Uranite](https://github.com/Uranite) |||
 || [Redmi Note 10 Pro]  | Android 11 |
-| [Kita2345](https://github.com/Kita2345)|||
-|| [Asus Zenfone Max Pro (M2)] | Android 9 |
+| [Kita2345](https://github.com/Kita2345) |||
+|| Asus Zenfone Max Pro (M2) | Android 9 |
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
 [Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/
 [Huawei P30 Pro]: https://consumer.huawei.com/en/phones/p30-pro/

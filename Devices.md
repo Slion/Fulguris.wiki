@@ -12,7 +12,7 @@ Add your name and the devices you can test Fulguris on:
 || [Samsung Galaxy S7 Edge]  | Android 8  |
 || [HTC One M8]  | Android 8  |
 || [LG Leon]  | Android 6  |
-| [theriel](https://github.com/theriel) |||
+| [theriel](https://github.com/theriel) AKA Therieco |||
 || [Oneplus 7 Pro] | Android 11  |
 | [Zero3K](https://github.com/Zero3K) |||
 || Lenovo Tab M10 (TB-X505F) | Android 10  |

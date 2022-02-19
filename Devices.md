@@ -31,6 +31,8 @@ Add your name and the devices you can test Fulguris on:
 || [Motorola G Power - 2020]  | Android 11|
 | [Uranite](https://github.com/Uranite) |||
 || [Redmi Note 10 Pro]  | Android 11 |
+| [YuriV1king](https://github.com/YuriV1king) |||
+|| [ZTE Blade V9 Vita] | Android 8.1.0 |
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
 [Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/
@@ -46,5 +48,3 @@ Add your name and the devices you can test Fulguris on:
 [Acer Chromebook CB315-3H]: https://www.acer.com/ac/en/GB/content/model/NX.HKBEK.003 
 [Motorola G Power - 2020]: https://www.motorola.com/us/smartphones-moto-g-power/p?skuId=617/
 [Redmi Note 10 Pro]: https://www.mi.com/global/product/redmi-note-10-pro/
-| [YuriV1king](https://github.com/YuriV1king) |||
-|| [ZTE Blade V9 Vita] | Android 8.1.0 |

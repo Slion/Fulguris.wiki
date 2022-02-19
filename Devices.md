@@ -46,5 +46,5 @@ Add your name and the devices you can test Fulguris on:
 [Acer Chromebook CB315-3H]: https://www.acer.com/ac/en/GB/content/model/NX.HKBEK.003 
 [Motorola G Power - 2020]: https://www.motorola.com/us/smartphones-moto-g-power/p?skuId=617/
 [Redmi Note 10 Pro]: https://www.mi.com/global/product/redmi-note-10-pro/
-| [YuriV1king] (https://github.com/YuriV1king) |||
+| [YuriV1king](https://github.com/YuriV1king) |||
 || [ZTE Blade V9 Vita] | Android 8.1.0 |

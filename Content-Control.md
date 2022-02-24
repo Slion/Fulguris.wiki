@@ -44,3 +44,17 @@ The most obvious part here is the lack of support for cosmetic filtering (elemen
 * [app](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#app)
 * [popup](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#popup-modifier) / [popunder](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#popunder): not sure if this is applicable to WebView
 * [object, object-subrequest](https://kb.adguard.com/en/general/how-to-create-your-own-ad-filters#object-modifier): no need, WebView doesn't have support for such plugins
+
+### failed tests according to [ABP test pages](https://testpages.adblockplus.org)
+
+* Subdocument: **should be supported, but fails**
+* XMLHTTPrequest: **should be supported, but fails**
+* Third Party: **should be supported, but one of two tests fails**
+* CSP: **should be supported, but scrips-src test fails**
+* Header: not supported, planned
+* WebRTC: not supported, planned
+* Rewrite: not supported, planned
+* Element hiding: not supported, may be implemented at some point
+* Ping: not supported, no indication on failure or success
+* WebSocket: not supported, no indication on failure or success
+* Popup: all examples open in the same window, thus they are not popups

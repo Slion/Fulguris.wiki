@@ -31,8 +31,7 @@ Add your name and the devices you can test Fulguris on:
 || [Motorola G Power - 2020]  | Android 11|
 | [Uranite](https://github.com/Uranite) |||
 || [Redmi Note 10 Pro]  | Android 11 |
-| [YuriV1king](https://github.com/YuriV1king) |||
-|| ZTE Blade V9 Vita | Android 8.1.0 |
+
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
 [Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/

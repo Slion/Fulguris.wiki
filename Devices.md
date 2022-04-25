@@ -1,4 +1,4 @@
-Add your name and the devices you can test Fulguris on:
+Add your user name and the devices you can test Fulguris on:
 
 | User | Device  | OS |
 | ---- | ------- | -- |

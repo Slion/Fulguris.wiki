@@ -31,8 +31,6 @@ Add your user name and the devices you can test Fulguris on:
 || [Motorola G Power - 2020]  | Android 11|
 | [Uranite](https://github.com/Uranite) |||
 || [Redmi Note 10 Pro]  | Android 11 |
-| [Yuri-VK](https://github.com/Yuri-VK) |||
-|| ZTE Blade V9 vita | Android 8.1  |
 
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/

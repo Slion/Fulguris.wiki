@@ -30,7 +30,7 @@ Add your user name and the devices you can test Fulguris on:
 || [F(x)tec Pro¹]  | Android 11 (LineageOS 18.1) |
 || [Motorola G Power - 2020]  | Android 11|
 | [Uranite](https://github.com/Uranite) |||
-|| [Redmi Note 10 Pro]  | Android 11 |
+|| [Redmi Note 10 Pro]  | Android 13 |
 
 
 [Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/

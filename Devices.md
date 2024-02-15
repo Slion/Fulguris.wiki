@@ -5,8 +5,8 @@ Add your user name and the devices you can test Fulguris on:
 | [Slion](https://github.com/Slion) |||
 || [Honor Magic V2] | Android 13 |
 || [Samsung Galaxy Tab S8 Ultra] | Android 14 |
-|| [Samsung Galaxy Tab S6]  | Android 11 |
-|| [Samsung Galaxy A22 4G]  | Android 11  |
+|| [Samsung Galaxy Tab S6] | Android 11 |
+|| [Samsung Galaxy A22 4G] | Android 14 |
 || [F(x)tec Pro¹]  | Android 11 - Lineage 18.1  |
 || [Huawei P30 Pro]  | Android 10  |
 || [LG G8X ThinQ]  | Android 10  |
@@ -37,8 +37,8 @@ Add your user name and the devices you can test Fulguris on:
 [Samsung Galaxy Tab S8 Ultra]: https://www.gsmarena.com/samsung_galaxy_tab_s8_ultra-11274.php
 [Samsung Galaxy Tab S6]: https://www.gsmarena.com/samsung_galaxy_tab_s6-9781.php
 [Samsung Galaxy A22 4G]: https://www.gsmarena.com/samsung_galaxy_a22-10948.php
-[Samsung Galaxy S4 Mini] : https://www.gsmarena.com/samsung_i9190_galaxy_s4_mini-5375.php
-[Samsung Galaxy S4 Mini Plus] : https://www.gsmarena.com/samsung_galaxy_s4_mini_i9195i-7468.php
+[Samsung Galaxy S4 Mini]: https://www.gsmarena.com/samsung_i9190_galaxy_s4_mini-5375.php
+[Samsung Galaxy S4 Mini Plus]: https://www.gsmarena.com/samsung_galaxy_s4_mini_i9195i-7468.php
 [Huawei P30 Pro]: https://consumer.huawei.com/en/phones/p30-pro/
 [LG G8X ThinQ]: https://www.lg.com/us/mobile-phones/g8x-thinq-dual-screen
 [F(x)tec Pro¹]: https://www.fxtec.com/pro1/

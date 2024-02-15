@@ -26,8 +26,8 @@ Add your user name and the devices you can test Fulguris on:
 | [helmick43270](https://github.com/helmick43270) ||| 
 || LG Stylo 3 Plus  | Android 7   |
 | [Helium314](https://github.com/Helium314) ||| 
-|| Samsung Galaxy S4 Mini | Android 9 (LineageOS 16.0) |
-|| Samsung Galaxy S4 Mini Plus | Android 9 (LineageOS 16.0)  |
+|| [Samsung Galaxy S4 Mini] | Android 9 (LineageOS 16.0) |
+|| [Samsung Galaxy S4 Mini Plus] | Android 9 (LineageOS 16.0)  |
 | [HookPro1](https://github.com/HookPro1) |||
 || [F(x)tec Pro¹]  | Android 11 (LineageOS 18.1) |
 || [Motorola G Power - 2020]  | Android 11|
@@ -37,6 +37,8 @@ Add your user name and the devices you can test Fulguris on:
 [Samsung Galaxy Tab S8 Ultra]: https://www.gsmarena.com/samsung_galaxy_tab_s8_ultra-11274.php
 [Samsung Galaxy Tab S6]: https://www.gsmarena.com/samsung_galaxy_tab_s6-9781.php
 [Samsung Galaxy A22 4G]: https://www.gsmarena.com/samsung_galaxy_a22-10948.php
+[Samsung Galaxy S4 Mini] : https://www.gsmarena.com/samsung_i9190_galaxy_s4_mini-5375.php
+[Samsung Galaxy S4 Mini Plus] : https://www.gsmarena.com/samsung_galaxy_s4_mini_i9195i-7468.php
 [Huawei P30 Pro]: https://consumer.huawei.com/en/phones/p30-pro/
 [LG G8X ThinQ]: https://www.lg.com/us/mobile-phones/g8x-thinq-dual-screen
 [F(x)tec Pro¹]: https://www.fxtec.com/pro1/

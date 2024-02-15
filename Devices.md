@@ -3,6 +3,8 @@ Add your user name and the devices you can test Fulguris on:
 | User | Device  | OS |
 | ---- | ------- | -- |
 | [Slion](https://github.com/Slion) |||
+|| [Honor Magic V2] | Android 13 |
+|| [Samsung Galaxy Tab S8 Ultra] | Android 14 |
 || [Samsung Galaxy Tab S6]  | Android 11 |
 || [Samsung Galaxy A22 4G]  | Android 11  |
 || [F(x)tec Pro¹]  | Android 11 - Lineage 18.1  |
@@ -32,13 +34,13 @@ Add your user name and the devices you can test Fulguris on:
 | [Uranite](https://github.com/Uranite) |||
 || [Redmi Note 10 Pro]  | Android 13 |
 
-
-[Samsung Galaxy Tab S6]: https://www.samsung.com/global/galaxy/galaxy-tab-s6/
-[Samsung Galaxy A22 4G]: https://www.samsung.com/de/smartphones/galaxy-a/galaxy-a22-black-64gb-sm-a225fzkdeub/
+[Samsung Galaxy Tab S8 Ultra]: https://www.gsmarena.com/samsung_galaxy_tab_s8_ultra-11274.php
+[Samsung Galaxy Tab S6]: https://www.gsmarena.com/samsung_galaxy_tab_s6-9781.php
+[Samsung Galaxy A22 4G]: https://www.gsmarena.com/samsung_galaxy_a22-10948.php
 [Huawei P30 Pro]: https://consumer.huawei.com/en/phones/p30-pro/
 [LG G8X ThinQ]: https://www.lg.com/us/mobile-phones/g8x-thinq-dual-screen
 [F(x)tec Pro¹]: https://www.fxtec.com/pro1/
-[Samsung Galaxy S7 Edge]: https://www.samsung.com/levant/smartphones/galaxy-s7-edge-g935f/
+[Samsung Galaxy S7 Edge]: https://www.gsmarena.com/samsung_galaxy_s7_edge-7945.php
 [HTC One M8]: https://www.htc.com/us/support/htc-one-m8/
 [LG Leon]: https://www.lg.com/uk/mobile-phones/lg-H340N
 [Oneplus 7 Pro]: https://www.oneplus.com/7pro
@@ -47,3 +49,4 @@ Add your user name and the devices you can test Fulguris on:
 [Acer Chromebook CB315-3H]: https://www.acer.com/ac/en/GB/content/model/NX.HKBEK.003 
 [Motorola G Power - 2020]: https://www.motorola.com/us/smartphones-moto-g-power/p?skuId=617/
 [Redmi Note 10 Pro]: https://www.mi.com/global/product/redmi-note-10-pro/
+[Honor Magic V2]: https://www.hihonor.com/global/phones/honor-magic-v2/

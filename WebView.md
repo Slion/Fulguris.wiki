@@ -1,5 +1,9 @@
 Fulguris is using [WebView] to display web pages. [WebView] is part of [Chromium] which is the engine [Chrome] is based on. Therefore Fulguris is arguably just as fast and secure as the most popular web browser on earth.
 
+# Webkit
+
+[WebView] APIs are published through Jetpack [Webkit]. Checkout the [Webkit] release notes to keep on top of new features.
+
 # DevTools
 Fulguris provides easy access to WebView [DevTools] from *Menu > Settings > About > WebView version*.
 
@@ -41,6 +45,7 @@ Android devices [restrict the packages] that [can provide WebView] implementatio
 - [WebView docs]
 
 [WebView]: https://www.chromium.org/developers/androidwebview
+[Webkit]: https://developer.android.com/jetpack/androidx/releases/webkit
 [Chromium]: https://www.chromium.org
 [Chrome]: https://www.google.com/chrome/
 [DevTools]: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/developer-ui.md

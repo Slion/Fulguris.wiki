@@ -1,4 +1,4 @@
-Add your user name and the devices you can test Fulguris on:
+Feel free to add your user name and the devices you can test Fulguris on:
 
 | User | Device  | OS |
 | ---- | ------- | -- |
@@ -13,6 +13,7 @@ Add your user name and the devices you can test Fulguris on:
 || [F(x)tec Pro¹]  | Android 9  |
 || [Samsung Galaxy S7 Edge]  | Android 8  |
 || [HTC One M8]  | Android 8  |
+|| [HUAWEI P8 lite 2017]  | Android 7  |
 || [LG Leon]  | Android 6  |
 | [theriel](https://github.com/theriel) AKA Therieco |||
 || [Oneplus 7 Pro] | Android 11  |
@@ -52,3 +53,4 @@ Add your user name and the devices you can test Fulguris on:
 [Motorola G Power - 2020]: https://www.motorola.com/us/smartphones-moto-g-power/p?skuId=617/
 [Redmi Note 10 Pro]: https://www.mi.com/global/product/redmi-note-10-pro/
 [Honor Magic V2]: https://www.hihonor.com/global/phones/honor-magic-v2/
+[HUAWEI P8 lite 2017]: https://www.gsmarena.com/huawei_p8_lite_(2017)-8516.php

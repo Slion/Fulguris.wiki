@@ -11,6 +11,7 @@ Feel free to add your user name and the devices you can test Fulguris on:
 || [Huawei P30 Pro]  | Android 10  |
 || [LG G8X ThinQ]  | Android 10  |
 || [F(x)tec Pro¹]  | Android 9  |
+|| [Samsung Galaxy S8+]  | Android 9  |
 || [Samsung Galaxy S7 Edge]  | Android 8  |
 || [HTC One M8]  | Android 8  |
 || [HUAWEI P8 lite 2017]  | Android 7  |
@@ -54,3 +55,4 @@ Feel free to add your user name and the devices you can test Fulguris on:
 [Redmi Note 10 Pro]: https://www.mi.com/global/product/redmi-note-10-pro/
 [Honor Magic V2]: https://www.hihonor.com/global/phones/honor-magic-v2/
 [HUAWEI P8 lite 2017]: https://www.gsmarena.com/huawei_p8_lite_(2017)-8516.php
+[Samsung Galaxy S8+]: https://www.gsmarena.com/samsung_galaxy_s8+-8523.php

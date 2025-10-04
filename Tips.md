@@ -8,13 +8,29 @@ Our example commands typically use Chrome package name: `com.android.chrome`.
 
 # Disable an app
 
+⚠️ Disabling an app clears all its data storage
 `adb shell pm disable-user --user 0 com.android.chrome`.
 
 # Enable an app
 
 `adb shell pm enable com.android.chrome`
 
-# Reset default browser app
+# Open default apps settings
+
+`adb shell am start -a android.settings.MANAGE_DEFAULT_APPS_SETTINGS`
+
+# Default browser
+
+## Check default browser
+
+`adb shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://www.example.com`
+
+##  Launch default browser
+
+If no default available it will open the chooser:
+`adb shell am start -a android.intent.action.VIEW -d http://www.example.com`
+
+## Reset default browser
 
 Some devices won't let you simply clear your default Browser application through settings. You should be able to clear it by running `adb shell pm clear <package-name>` where `package-name` is your current default browser. However that did not even work on HONOR Magic V2 for instance.
 

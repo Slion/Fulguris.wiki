@@ -1,0 +1,1 @@
+For testing purposes it can be useful to reset your default browser app.

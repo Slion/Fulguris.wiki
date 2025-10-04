@@ -41,6 +41,6 @@ Some devices won't let you simply clear your default Browser application through
 Here is my workaround using device UI:
 - Set an app as default browser
 - Open that app info settings
-- Disable that app
+- Disable that app - ⚠️ Clears all app data
 
 The downside is that you can't use that browser unless you re-enable it. I'm usually doing that using Chrome `com.android.chrome` since I typically have Chrome beta installed and a bunch of other browsers I can use instead.

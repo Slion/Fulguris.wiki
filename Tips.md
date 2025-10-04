@@ -2,21 +2,23 @@ Tips and tricks useful for Android Web Browser developers.
 
 Our example commands typically use Chrome package name: `com.android.chrome`.
 
-# Open app info settings
+# App management
+
+## Open app info settings
 
 `adb shell am start -a android.settings.APPLICATION_DETAILS_SETTINGS -d package:com.android.chrome`
 
-# Disable an app
+## Disable an app
 
 ⚠️ Disabling an app clears all its data storage
 
 `adb shell pm disable-user --user 0 com.android.chrome`.
 
-# Enable an app
+## Enable an app
 
 `adb shell pm enable com.android.chrome`
 
-# Open default apps settings
+## Open default apps settings
 
 `adb shell am start -a android.settings.MANAGE_DEFAULT_APPS_SETTINGS`
 

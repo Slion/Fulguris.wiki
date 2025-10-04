@@ -31,6 +31,7 @@ Our example commands typically use Chrome package name: `com.android.chrome`.
 ##  Launch default browser
 
 If no default available it will open the chooser:
+
 `adb shell am start -a android.intent.action.VIEW -d http://www.example.com`
 
 ## Reset default browser

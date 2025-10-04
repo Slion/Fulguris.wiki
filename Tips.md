@@ -9,6 +9,7 @@ Our example commands typically use Chrome package name: `com.android.chrome`.
 # Disable an app
 
 ⚠️ Disabling an app clears all its data storage
+
 `adb shell pm disable-user --user 0 com.android.chrome`.
 
 # Enable an app

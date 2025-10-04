@@ -1,4 +1,4 @@
-The tools we use.
+The tools we use:
 
 - [App Manager]
 

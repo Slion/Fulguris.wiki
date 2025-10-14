@@ -44,3 +44,11 @@ Here is my workaround using device UI:
 - Disable that app - ⚠️ Disabling an app clears all app data
 
 The downside is that you can't use that browser unless you re-enable it. I'm usually doing that using Chrome `com.android.chrome` since I typically have Chrome beta installed and a bunch of other browsers I can use instead.
+
+## Launch search query using default search app
+
+`adb shell am start -a android.intent.action.WEB_SEARCH --es query "test"`
+
+## Launch search query using Fulguris debug
+
+`adb shell am start -n net.slions.fulguris.full.download.debug/fulguris.activity.MainActivity -a android.intent.action.WEB_SEARCH --es query "test search"`

@@ -52,3 +52,10 @@ The downside is that you can't use that browser unless you re-enable it. I'm usu
 ## Launch search query using Fulguris debug
 
 `adb shell am start -n net.slions.fulguris.full.download.debug/fulguris.activity.MainActivity -a android.intent.action.WEB_SEARCH --es query "test search"`
+
+## Reset default search app on HONOR
+
+- Open Settings → Apps → Default apps
+- Find whichever app is currently the default search handler (likely Google or Chrome)
+- Tap it and select Clear defaults
+- Next time you trigger a search intent, you'll see the chooser dialog

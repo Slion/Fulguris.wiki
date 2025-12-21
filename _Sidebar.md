@@ -1,1 +1,1 @@
-How does it work?
+<!-- Custom sidebar content -->

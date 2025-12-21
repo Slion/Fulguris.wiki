@@ -1,1 +1,1 @@
-Wiki Footer
+<!-- Custom footer content -->

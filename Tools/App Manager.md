@@ -301,9 +301,9 @@ adb shell sh /sdcard/Android/data/io.github.muntashirakon.AppManager/files/enabl
 
 ## Related Documentation
 
-- [Tools/browserleaks.com](browserleaks.com.md) - Web-based testing tool
-- [Development/Geolocation](../Development/Geolocation.md) - Location permission implementation
-- [Development/Privacy](../Development/Privacy.md) - Privacy feature development
+- [BrowserLeaks](/Slion/Fulguris/wiki/browserleaks.com) - Web-based testing tool
+- [Geolocation](/Slion/Fulguris/wiki/Geolocation) - Location permission implementation
+- [Privacy](/Slion/Fulguris/wiki/Privacy) - Privacy feature development
 
 ## External Links
 

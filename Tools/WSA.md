@@ -431,10 +431,10 @@ Frees up RAM and CPU resources.
 
 ## Related Documentation
 
-- [Tools/ADB](ADB) - Android Debug Bridge for device communication
-- [Tools/Android Studio](Android-Studio) - IDE with emulator management
-- [Tools/Gradlew](Gradlew) - Building APKs for WSA
-- [Development/Building](../Development/Building) - Build variants and configurations
+- [ADB](/Slion/Fulguris/wiki/ADB) - Android Debug Bridge for device communication
+- [Android Studio](/Slion/Fulguris/wiki/Android-Studio) - IDE with emulator management
+- [Gradlew](/Slion/Fulguris/wiki/Gradlew) - Building APKs for WSA
+- [Building](/Slion/Fulguris/wiki/Building) - Build variants and configurations
 
 ## External Links
 

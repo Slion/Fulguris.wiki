@@ -309,7 +309,7 @@ Simple: M10,10L20,20
 - No installation wanted
 
 ### When to Use Full Vector Editor
-- **[Affinity Designer](Affinity%20Designer.md)** - Complex icons, original artwork
+- **[Affinity Designer](/Slion/Fulguris/wiki/Affinity-Designer)** - Complex icons, original artwork
 - **Inkscape** - Advanced path operations, effects
 - **Adobe Illustrator** - Professional design work
 
@@ -346,13 +346,13 @@ Simple: M10,10L20,20
 
 **Problem:** Too many control points to manage
 
-**Solution:** Use [Affinity Designer](Affinity%20Designer.md) for complex editing, then export path
+**Solution:** Use [Affinity Designer](/Slion/Fulguris/wiki/Affinity-Designer) for complex editing, then export path
 
 ## Related Documentation
 
-- [Tools/Affinity Designer](Affinity%20Designer.md) - Professional vector graphics editing
-- [Tools/Android Studio](Android%20Studio.md) - Preview icons in context
-- [Design/Icons](../Design/Icons.md) - Icon design guidelines for Fulguris
+- [Affinity Designer](/Slion/Fulguris/wiki/Affinity-Designer) - Professional vector graphics editing
+- [Android Studio](/Slion/Fulguris/wiki/Android-Studio) - Preview icons in context
+- [Design/Icons](/Slion/Fulguris/wiki/Icons) - Icon design guidelines for Fulguris
 
 ## External Links
 

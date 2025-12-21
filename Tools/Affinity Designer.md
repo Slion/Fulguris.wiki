@@ -506,7 +506,7 @@ Effects: Stroke, Fill, Gradients, Shadows
 - Quick path tweaks
 - Learning SVG syntax
 - No software installation available
-- See: [Tools/SVG Path Editor](SVG%20Path%20Editor.md)
+- See: [SVG Path Editor](/Slion/Fulguris/wiki/SVG-Path-Editor)
 
 ### When to Use Android Asset Studio
 - Generating density variants
@@ -542,10 +542,10 @@ Effects: Stroke, Fill, Gradients, Shadows
 
 ## Related Documentation
 
-- [Tools/SVG Path Editor](SVG%20Path%20Editor.md) - Quick SVG path editing
-- [Tools/Android Studio](Android%20Studio.md) - Previewing icons in context
-- [Design/Icons](../Design/Icons.md) - Icon design guidelines for Fulguris
-- [Design/Branding](../Design/Branding.md) - Brand identity guidelines
+- [SVG Path Editor](/Slion/Fulguris/wiki/SVG-Path-Editor) - Quick SVG path editing
+- [Android Studio](/Slion/Fulguris/wiki/Android-Studio) - Previewing icons in context
+- [Design/Icons](/Slion/Fulguris/wiki/Icons) - Icon design guidelines for Fulguris
+- [Design/Branding](/Slion/Fulguris/wiki/Branding) - Brand identity guidelines
 
 ## External Links
 

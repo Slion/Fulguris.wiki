@@ -122,9 +122,9 @@ BrowserLeaks is a comprehensive suite of online tools for testing browser privac
 
 ## Related Documentation
 
-- [Geolocation Implementation](../Development/Geolocation.md)
-- [Client Hints Support](../Development/ClientHints.md)
-- [Privacy Features](../Features/Privacy.md)
+- [Geolocation Implementation](/Slion/Fulguris/wiki/Geolocation)
+- [Client Hints Support](/Slion/Fulguris/wiki/ClientHints)
+- [Privacy Features](/Slion/Fulguris/wiki/Privacy)
 
 ## External Links
 

@@ -810,10 +810,10 @@ Android Studio uses Gradle wrapper internally:
 
 ## Related Documentation
 
-- [Tools/ADB](ADB.md) - Installing and launching APKs on devices
-- [Tools/Android Studio](Android%20Studio.md) - IDE integration with Gradle
-- [Development/Building](../Development/Building.md) - Complete build process
-- [Development/Testing](../Development/Testing.md) - Running tests with Gradle
+- [ADB](/Slion/Fulguris/wiki/ADB) - Installing and launching APKs on devices
+- [Android Studio](/Slion/Fulguris/wiki/Android-Studio) - IDE integration with Gradle
+- [Building](/Slion/Fulguris/wiki/Building) - Complete build process
+- [Testing](/Slion/Fulguris/wiki/Testing) - Running tests with Gradle
 
 ## External Links
 

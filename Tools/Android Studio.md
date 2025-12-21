@@ -474,9 +474,9 @@ Fulguris has multiple build variants for different distribution channels:
 
 ## Related Documentation
 
-- [Tools/App Manager](App%20Manager.md) - Device-side debugging and package management
-- [Tools/browserleaks.com](browserleaks.com.md) - Web-based feature testing
-- [Development/Building](../Development/Building.md) - Build configuration and release process
+- [App Manager](/Slion/Fulguris/wiki/App-Manager) - Device-side debugging and package management
+- [BrowserLeaks](/Slion/Fulguris/wiki/browserleaks.com) - Web-based feature testing
+- [Building](/Slion/Fulguris/wiki/Building) - Build configuration and release process
 
 ## External Links
 

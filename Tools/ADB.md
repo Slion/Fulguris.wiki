@@ -668,10 +668,10 @@ adb logcat -v time > "fulguris_bug_$(Get-Date -Format 'yyyyMMdd_HHmmss').txt"
 
 ## Related Documentation
 
-- [Tools/Android Studio](Android%20Studio.md) - IDE with built-in ADB integration
-- [Tools/Gradlew](Gradlew.md) - Build tool for compiling APKs
-- [Tools/App Manager](AppManager.md) - Device-side package management
-- [Development/Building](../Development/Building.md) - Build and deployment process
+- [Android Studio](/Slion/Fulguris/wiki/Android-Studio) - IDE with built-in ADB integration
+- [Gradlew](/Slion/Fulguris/wiki/Gradlew) - Build tool for compiling APKs
+- [App Manager](/Slion/Fulguris/wiki/App-Manager) - Device-side package management
+- [Building](/Slion/Fulguris/wiki/Building) - Build and deployment process
 
 ## External Links
 

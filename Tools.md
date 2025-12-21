@@ -4,14 +4,17 @@ The tools we use to develop and test Fulguris:
 
 ## Testing & Debugging
 
-- [App Manager](Tools/AppManager.md) - Comprehensive Android package manager for debugging and inspecting Fulguris
-- [BrowserLeaks](Tools/browserleaks.com.md) - Web-based testing tool for validating browser features and privacy
+- [App Manager](Tools/App-Manager) - Comprehensive Android package manager for debugging and inspecting Fulguris
+- [BrowserLeaks](Tools/browserleaks.com) - Web-based testing tool for validating browser features and privacy
+- [ADB](Tools/ADB) - Android Debug Bridge for device communication and debugging
+- [WSA](Tools/WSA) - Windows Subsystem for Android for testing on Windows 11
 
 ## Development
 
-- [Android Studio](Tools/Android%20Studio.md) - Official IDE for Android development
-- [SVG Path Editor](Tools/SVG%20Path%20Editor.md) - Web-based tool for quickly modifying icon paths
-- [Affinity Designer](Tools/Affinity%20Designer.md) - Professional vector graphics editor
+- [Android Studio](Tools/Android-Studio) - Official IDE for Android development
+- [Gradlew](Tools/Gradlew) - Gradle Wrapper for building and managing the project
+- [SVG Path Editor](Tools/SVG-Path-Editor) - Web-based tool for quickly modifying icon paths
+- [Affinity Designer](Tools/Affinity-Designer) - Professional vector graphics editor
 
 ## External Links
 

@@ -4,8 +4,8 @@
 
 **SVG Path Editor** is a free, web-based tool for creating and editing SVG path data. It provides a visual interface for designing vector paths, making it invaluable for quickly modifying icons and vector graphics used in Fulguris.
 
-**Website:** https://yqnn.github.io/svg-path-editor/  
-**GitHub:** https://github.com/Yqnn/svg-path-editor  
+**Website:** https://yqnn.github.io/svg-path-editor/
+**GitHub:** https://github.com/Yqnn/svg-path-editor
 **License:** MIT License
 
 ## Why SVG Path Editor for Fulguris
@@ -364,5 +364,5 @@ Simple: M10,10L20,20
 
 ---
 
-**Last Updated:** December 21, 2025  
+**Last Updated:** December 21, 2025
 **Maintained by:** Fulguris Development Team

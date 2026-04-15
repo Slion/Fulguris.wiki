@@ -35,6 +35,7 @@ Feel free to add your user name and the devices you can test Fulguris on:
 || [Motorola G Power - 2020]  | Android 11|
 | [Uranite](https://github.com/Uranite) |||
 || [Redmi Note 10 Pro]  | Android 13 |
+| [Unacceptium](https://github.com/Unacceptium) | [Ulefone Armor 15 EEA](https://www.ulefone.com/products/armor-15) | Android 12 |
 
 [Samsung Galaxy Tab S8 Ultra]: https://www.gsmarena.com/samsung_galaxy_tab_s8_ultra-11274.php
 [Samsung Galaxy Tab S6]: https://www.gsmarena.com/samsung_galaxy_tab_s6-9781.php

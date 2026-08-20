@@ -15,15 +15,33 @@ solves this by putting a movable on‑screen pointer over the web page.
 ## What cursor mode does
 
 - Shows an arrow cursor on top of the web page.
-- **D‑pad** arrows move the cursor; a game controller's **left stick** moves it too.
+- **D‑pad** arrows move the cursor while cursor mode is on.
 - The **select / OK** button (or a controller's **A** button) clicks whatever is under
   the cursor. Pages get a real mouse‑style interaction, so hover effects and precise
-  links/buttons work.
-- Pushing against the edge of the page **scrolls** it, so you can reach content further
-  down without losing the cursor off‑screen.
+  links/buttons (including video scrub bars) work.
+- Pushing against the edge of the page **scrolls** whatever is under the cursor — the outer
+  page, or a nested panel such as a video site's comments/related list — like a mouse wheel.
+- The cursor **fades out** after a few seconds of no movement and reappears the moment you
+  move it again (you can change or disable this timeout in settings).
 
 While cursor mode is on, the D‑pad drives the cursor instead of jumping between on‑screen
 controls. Turn it off to go back to normal focus navigation of the toolbar, tabs and menus.
+
+### Game controllers: the right stick is always a pointer
+
+On a **two‑stick game controller** the **right stick** moves the cursor at any time — you do
+**not** need to turn cursor mode on first. The left stick still scrolls the page and the
+D‑pad still moves focus as usual; the right stick simply adds a pointer whenever you nudge
+it, and the **A** button clicks wherever the cursor is. (Turning cursor mode on additionally
+lets the D‑pad drive the cursor, for remotes without a second stick.)
+
+## Working with videos
+
+- **Fullscreen** video (e.g. tapping a video's fullscreen button) keeps the cursor available
+  and clickable, so you can operate on‑video controls and the timeline.
+- The hardware **media keys** on your remote control the page's video: **play/pause** toggles
+  playback, and **rewind / fast‑forward** seek by 10 seconds. (A *long* press of fast‑forward
+  is reserved for toggling cursor mode.)
 
 ## Turning cursor mode on and off
 
@@ -46,4 +64,9 @@ Under **Settings → General → Cursor**:
 
 - **Cursor mode hotkey** — enable or disable the hold‑fast‑forward shortcut (on by default).
   The **Cursor** menu item still works regardless of this setting.
-- **Cursor speed** — how fast the cursor moves; holding a direction accelerates it.
+- **Cursor speed** — how fast the cursor moves. Speed and acceleration are scaled to your
+  screen's physical size, so they feel consistent across different TVs.
+- **Cursor acceleration** — how much the cursor speeds up while you hold a direction.
+- **Cursor fade timeout** — how long (in milliseconds) the cursor stays still before it
+  fades out. Set it to **0** to keep the cursor visible at all times.
+

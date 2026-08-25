@@ -97,7 +97,6 @@ Fulguris has multiple build variants for different distribution channels:
 
 **Product Flavors:**
 - `slions` - Base flavor with Slions branding
-- `styx` - Alternative branding (legacy)
 
 **Distribution Variants:**
 - `full` - Full feature set with all capabilities

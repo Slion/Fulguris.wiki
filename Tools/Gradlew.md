@@ -302,7 +302,6 @@ adb install -r app/build/outputs/apk/slionsFullDownload/debug/app-slions-full-do
 # - slionsFullPlaystoreRelease
 # - slionsFullFdroidDebug
 # - slionsFullFdroidRelease
-# - (and styx variants)
 ```
 
 **When to Use:**
@@ -505,7 +504,6 @@ android {
     flavorDimensions "branding", "distribution"
     productFlavors {
         slions { dimension "branding" }
-        styx { dimension "branding" }
 
         fullDownload { dimension "distribution" }
         fullPlaystore { dimension "distribution" }
